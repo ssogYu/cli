@@ -7,6 +7,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:analyze": "vite build --mode analyze",
+    "build:speed": "node --cpu-prof --cpu-prof-dir=dist --cpu-prof-name=vite-build.cpuprofile ./node_modules/vite/bin/vite.js build",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write ."
@@ -32,6 +34,7 @@
     "globals": "^17.5.0",
     "less": "^4.4.2",
     "prettier": "^3.8.2",
+    "rollup-plugin-visualizer": "^6.0.3",
     "sass": "^1.99.0",
     "typescript": "^5.9.3",
     "vite": "^8.0.8"

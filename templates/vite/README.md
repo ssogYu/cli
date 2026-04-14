@@ -21,6 +21,8 @@
 ```bash
 npm run dev
 npm run build
+npm run build:analyze
+npm run build:profile
 npm run preview
 npm run lint
 npm run format
