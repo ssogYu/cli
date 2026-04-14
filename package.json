@@ -1,0 +1,46 @@
+{
+  "name": "unifiying_cli_tool",
+  "version": "1.0.0",
+  "description": "企业级 React 脚手架生成工具，可按交互配置生成 Vite 或 Webpack 模板。",
+  "bin": {
+    "unifiying": "./bin/unifiying.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "dev": "node --watch ./src/index.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "pack:check": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["cli", "scaffold", "vite", "webpack", "react"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-typescript": "^7.28.5",
+    "commander": "^14.0.3",
+    "fs-extra": "^11.3.4",
+    "inquirer": "^13.4.1",
+    "picocolors": "^1.1.1",
+    "validate-npm-package-name": "^7.0.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.2.0",
+    "globals": "^17.5.0",
+    "prettier": "^3.8.2"
+  }
+}

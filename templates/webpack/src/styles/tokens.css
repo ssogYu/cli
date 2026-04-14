@@ -1,0 +1,23 @@
+:root {
+  --bg: #0b1220;
+  --panel: rgba(9, 19, 35, 0.9);
+  --panel-strong: rgba(14, 28, 52, 0.94);
+  --text: #f1f5ff;
+  --muted: #94a6c8;
+  --line: rgba(148, 166, 200, 0.16);
+  --accent: #ffd36b;
+  --accent-strong: #ff9f43;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.3);
+}
+
+.theme-day {
+  --bg: #f3f4f8;
+  --panel: rgba(255, 255, 255, 0.95);
+  --panel-strong: rgba(255, 255, 255, 1);
+  --text: #182233;
+  --muted: #667896;
+  --line: rgba(28, 41, 63, 0.12);
+  --accent: #e99100;
+  --accent-strong: #cc6600;
+  --shadow: 0 18px 56px rgba(12, 29, 59, 0.12);
+}

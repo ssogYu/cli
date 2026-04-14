@@ -1,0 +1,29 @@
+.metricCard {
+  position: relative;
+  overflow: hidden;
+}
+
+.metricCard::after {
+  content: '';
+  position: absolute;
+  inset: auto 16px 12px auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.3), transparent 70%);
+  pointer-events: none;
+}
+
+.metricCardHead {
+  align-items: center;
+}
+
+.metricTrend {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.32);
+}
+
+.metricDetail {
+  max-width: 30ch;
+}

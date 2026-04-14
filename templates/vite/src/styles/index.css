@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'PingFang SC', sans-serif;
+  background:
+    radial-gradient(circle at top right, rgba(42, 198, 135, 0.18), transparent 26%),
+    radial-gradient(circle at left bottom, rgba(18, 92, 243, 0.22), transparent 24%),
+    var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  min-height: 100vh;
+}
+
+.shell-sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2.25rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-right: 1px solid var(--line);
+  backdrop-filter: blur(18px);
+}
+
+.sidebar-copy,
+.hero-panel p,
+.metric-card p,
+.insight-item p,
+.status-panel p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.shell-nav {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.shell-nav-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: transparent;
+  color: var(--text);
+}
+
+.shell-nav-item.active {
+  background: var(--panel-strong);
+  border-color: rgba(130, 249, 198, 0.34);
+  box-shadow: var(--shadow);
+}
+
+.shell-nav-item small {
+  color: var(--muted);
+}
+
+.theme-toggle {
+  padding: 0.95rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(120deg, var(--accent), var(--accent-strong));
+  color: #04111e;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.shell-main {
+  padding: 2.25rem;
+}
+
+.page-content {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero-panel,
+.metric-card,
+.insight-item,
+.status-panel {
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.hero-panel h2,
+.insight-item h3,
+.metric-card h3,
+.status-panel h2 {
+  margin: 0.4rem 0 0.8rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.metric-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--muted);
+}
+
+.insight-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.insight-item strong {
+  display: inline-flex;
+  margin-bottom: 0.7rem;
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.loading-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 0 10px rgba(130, 249, 198, 0.08);
+}
+
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .shell-sidebar {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+}

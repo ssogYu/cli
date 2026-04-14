@@ -1,0 +1,39 @@
+{
+  "name": "unifiying_vite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "企业级 Vite + React 19 模板项目",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "axios": "^1.15.0",
+    "normalize.css": "^8.0.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^7.14.0",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.5.0",
+    "less": "^4.4.2",
+    "prettier": "^3.8.2",
+    "sass": "^1.99.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.8"
+  }
+}
