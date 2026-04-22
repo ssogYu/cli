@@ -27,6 +27,11 @@ module.exports = {
       {
         test: /\.(png|jpe?g|gif|svg)$/i,
         type: 'asset',
+        parser: {
+          dataUrlCondition: {
+            maxSize: 8 * 1024, // 小于 8KB 转为 Base64
+          },
+        },
       },
     ],
   },

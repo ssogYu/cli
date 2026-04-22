@@ -13,7 +13,7 @@ export function DashboardPage() {
     <section className="page-content">
       <header className="hero-panel">
         <p className="eyebrow">Build Pipeline</p>
-        <h2>Webpack 模板已就绪111</h2>
+        <h2>Webpack 模板已就绪</h2>
         <p>
           内置开发/生产配置拆分、资源处理、按需拆包与显式别名规则，适合对构建过程有更强控制需求的项目。
         </p>

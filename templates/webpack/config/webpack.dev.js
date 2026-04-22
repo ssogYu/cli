@@ -16,6 +16,15 @@ function getNetworkIPv4() {
 module.exports = merge(commonConfig, {
   mode: 'development',
   devtool: 'eval-cheap-module-source-map',
+  cache: {
+    type: 'filesystem',
+    name: 'dev-cache',
+    // 默认缓存目录为 node_modules/.cache/webpack
+    // cacheDirectory: path.resolve(__dirname, 'node_modules/.cache/webpack'),
+    buildDependencies: {
+      config: [__filename, require.resolve('./webpack.common')],
+    },
+  },
   plugins: [
     createDotenvPlugin('.env.development'),
     new webpack.DefinePlugin({
@@ -99,6 +108,7 @@ module.exports = merge(commonConfig, {
   devServer: {
     host: '0.0.0.0',
     port: 8080,
+    liveReload: false,
     hot: true,
     historyApiFallback: true,
     compress: true,
